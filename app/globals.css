@@ -1,0 +1,152 @@
+/* Page styles. The --aic-* tokens point at the same colours so that the chat and the page agree. */
+:root {
+  color-scheme: light dark;
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --text: #1f1d1a;
+  --muted: #5f5a52;
+  --line: #ddd7cc;
+  --accent: #8a3b12;
+  --on-accent: #ffffff;
+  --serif: ui-serif, Georgia, Cambria, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171614;
+    --surface: #201e1b;
+    --text: #ece8e0;
+    --muted: #aba498;
+    --line: #3a3630;
+    --accent: #e8a07a;
+    --on-accent: #1c1008;
+  }
+}
+
+/* The doubled :root outranks the library's own defaults whichever stylesheet the bundler emits last. */
+:root:root,
+:root:root [class*='aic-'] {
+  --aic-accent: var(--accent);
+  --aic-accent-text: var(--on-accent);
+  --aic-bg: var(--surface);
+  --aic-text: var(--text);
+  --aic-muted: var(--muted);
+  --aic-border: var(--line);
+  --aic-font: var(--sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 2.75rem);
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.role {
+  margin: 0.25rem 0 1rem;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+section,
+footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.chat-loading,
+.meta,
+.stack {
+  color: var(--muted);
+}
+
+.projects {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.projects > li + li {
+  margin-top: 2rem;
+}
+
+.meta,
+.links,
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.meta {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 0.9rem;
+}
+
+.status {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.stack {
+  font-size: 0.9rem;
+}
+
+.contact {
+  padding: 0;
+  list-style: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
