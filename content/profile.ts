@@ -6,7 +6,7 @@ export type ProjectStatus = (typeof PROJECT_STATUSES)[number];
 
 /** What each status means, sent next to it so the model does not have to guess. */
 export const STATUS_MEANING: Record<ProjectStatus, string> = {
-  production: 'Running in production with real accounts and real payments.',
+  production: 'Running in production and open to the public. The portfolio publishes no figures of users, customers or revenue.',
   live: 'Published and reachable on the web.',
   'live-test-payments': 'Published on the web, with its payments still in test mode.',
   'daily-use': 'Private tool the author built and uses every day.',

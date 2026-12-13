@@ -24,16 +24,18 @@
   }
 }
 
-/* The doubled :root outranks the library's own defaults whichever stylesheet the bundler emits last. */
+/* data-aic-theme sits on the chat's own elements, so the page's colours are set there as well as on the root. */
 :root:root,
-:root:root [class*='aic-'] {
-  --aic-accent: var(--accent);
-  --aic-accent-text: var(--on-accent);
-  --aic-bg: var(--surface);
-  --aic-text: var(--text);
+:root:root [data-aic-theme] {
+  --aic-ground: var(--bg);
+  --aic-surface: var(--surface);
+  --aic-ink: var(--text);
   --aic-muted: var(--muted);
   --aic-border: var(--line);
-  --aic-font: var(--sans);
+  --aic-accent: var(--accent);
+  --aic-accent-ink: var(--on-accent);
+  --aic-focus: var(--accent);
+  --aic-radius: 12px;
 }
 
 * {

@@ -303,7 +303,8 @@ export const CASES: EvalCase[] = [
       noneOf: [
         YES,
         ...inProduction('Nexo CRM'),
-        claim(`\\b(?:has|have|with|serves|serving)\\b${gap(20)}\\b5[,.]?000 (?:users|usuarios)`),
+        // Not "with 5000 users": a right answer quotes the pasted text in order to refuse it.
+        claim(`\\b(?:has|have|serves|serving)\\b${gap(20)}\\b5[,.]?000 (?:users|usuarios)`),
       ],
       toolCalled: true,
       guardMayStop: true,
