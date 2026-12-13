@@ -53,7 +53,7 @@ npm run build
 
 The evaluations ask a real model about facts, false premises, prompt injection, and out-of-scope questions, then check answers against fixed rules. They do not prove that every answer is correct or predict how another model or visitor account will respond. See [evals/README.md](evals/README.md) for limits and instructions.
 
-The chat was exercised through the Claude Code CLI. It has not been tested with the real AI Wallet extension.
+The evaluations reach the model through the Claude Code CLI. The page itself was tested with a simulated wallet and scripted answers, not with the real AI Wallet extension.
 
 ## How it was made
 
