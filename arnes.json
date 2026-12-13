@@ -1,1 +1,1 @@
-{ "pruebas": ["npm run typecheck", "npm test"] }
+{ "pruebas": ["npm", "run", "check"] }

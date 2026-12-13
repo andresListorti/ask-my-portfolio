@@ -4,6 +4,4 @@ node_modules/
 .env*
 *.tsbuildinfo
 evals/results/raw/
-RESULTADO.md
-.arnes-capturas/
 .vercel

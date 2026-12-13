@@ -13,6 +13,7 @@
     "start": "next start -p 4620",
     "typecheck": "tsc --noEmit",
     "test": "vitest run --configLoader native",
+    "check": "npm run typecheck && npm test",
     "eval": "node evals/run.ts"
   },
   "dependencies": {
