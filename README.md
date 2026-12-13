@@ -2,7 +2,7 @@
 
 This is a page where a visitor asks about the work of Andrés Listorti (AI-Native Full Stack Engineer). The visitor's own AI account writes the answer from published facts, served by a small read-only MCP server; the site holds no AI provider key.
 
-Live URL: not published yet.
+Live URL: <https://ask-my-portfolio-seven.vercel.app>
 
 ## How a question travels
 
