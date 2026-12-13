@@ -1,0 +1,34 @@
+{
+  "name": "ask-my-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "next dev -p 4620",
+    "build": "next build",
+    "start": "next start -p 4620",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --configLoader native",
+    "eval": "node evals/run.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@tensorpass/aiconnect": "^0.1.22",
+    "@tensorpass/aiconnect-react": "^0.1.22",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

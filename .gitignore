@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.cache/
+.env*
+*.tsbuildinfo
+evals/results/raw/
+RESULTADO.md
+.arnes-capturas/
+.vercel
