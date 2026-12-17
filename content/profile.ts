@@ -35,7 +35,7 @@ export const projects: Project[] = [
     kind: 'AI agent SaaS for Instagram and Facebook',
     year: '2026',
     status: 'production',
-    summary: 'Multi-tenant web app that turns an idea into an approved, published Instagram or Facebook post, plus metrics and inbox handling.',
+    summary: 'Multi-tenant web app that turns an idea into an approved, published Instagram or Facebook post, plus metrics and inbox handling. Available in Spanish, English and Portuguese.',
     stack: ['AI agents', 'LLM APIs', 'Gemini', 'OpenAI', 'Claude', 'React', 'Node.js', 'Express', 'Firestore', 'Meta Graph API', 'Mercado Pago'],
     decisions: [
       'Pluggable LLM providers for copy and images (Gemini, OpenAI, Claude), plus a manual mode.',
@@ -52,14 +52,14 @@ export const projects: Project[] = [
     kind: 'Legal-tech web app for Argentina',
     year: '2026',
     status: 'production',
-    summary: 'Plain-language legal help for people in Argentina: guides, a final-severance calculator and document templates to fill in and download, with accounts and payments. An orientation tool, not legal advice.',
+    summary: 'Plain-language legal help for people in Argentina: 19 guides, a final-severance calculator under Law 27.802 and 31 document templates exported to Word, with accounts, payments and an admin panel. An orientation tool, not legal advice.',
     stack: ['Next.js', 'React', 'TypeScript', 'Firebase', 'Mercado Pago', 'Vitest'],
     decisions: [
       'Every rule, cap and figure cites an official source, and the test suite fails if a template cites anything else.',
       'Signature-verified, idempotent payment webhooks: a late notice never credits a refunded payment again.',
       'Withdrawal-request flow and refunds from an admin panel with orders, users, metrics and prices.',
     ],
-    outcome: 'Live since November 3, 2026. The whole purchase circuit was tested in production with a small real payment.',
+    outcome: 'Live since November 3, 2026. The full purchase and refund flow was tested in production.',
     liveUrl: 'https://encaralo.com.ar',
   },
   {
@@ -68,7 +68,7 @@ export const projects: Project[] = [
     kind: 'The author\'s own multi-agent system',
     year: '2026',
     status: 'daily-use',
-    summary: 'A private system to run teams of AI coding agents: a director splits the work, Claude and Codex agents run in parallel in their own git worktrees, and nothing is merged with failing tests.',
+    summary: 'A private system to run teams of AI coding agents: a director splits the work, Claude and Codex agents run in parallel in their own git worktrees, and nothing is merged with failing tests. It has a live web control panel.',
     stack: ['Claude Code', 'Codex', 'MCP', 'TypeScript', 'Next.js', 'Vitest'],
     decisions: [
       'The director launches and follows the agents through an MCP server written for it in TypeScript.',
@@ -115,10 +115,11 @@ export const projects: Project[] = [
     kind: 'Marketing agency website',
     year: '2026',
     status: 'live',
-    summary: 'Full redesign of an Argentine marketing agency\'s site: monochrome, animated, with a brand-diagnostic lead funnel.',
+    summary: 'Full redesign of an Argentine marketing agency\'s site: monochrome, animated, with 11 service pages and a brand-diagnostic lead funnel to WhatsApp.',
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'GSAP', 'Motion', 'Zod'],
     decisions: [
       'The contact API validates with Zod, filters spam with a honeypot and limits the rate of requests.',
+      'SEO and security headers.',
       'Reduced-motion support, a skip link, ARIA states and focus handling in the mobile menu.',
     ],
     outcome: 'Delivered as a live Vercel build, ready to connect to the agency\'s own domain.',
